@@ -1,0 +1,170 @@
+:root{
+    --color-primario:#F5F9E9;
+    --color-texto:#C2C1A5;
+    --color-fondo :#000000;
+    --fuente: monospace;
+    --color-claro:#19180A;
+    --article-color:#624763;
+    --color:#6D98BA;
+    background-color: #6D98BA;
+    
+    
+}
+
+
+body {
+ font-family: var(--fuente);
+ color: var(--color-texto);
+ background-color: var(--color-fondo);
+ font-size: 16px;
+ line-height: 1.6;
+}
+h1 {
+ font-size: 2rem;
+ color: var(--color-primario);
+}
+h2 {
+ font-size: 1.5rem;
+ color: var(--color-primario);
+ margin-bottom: 12px;
+}
+h3 {
+ font-size: 1.15rem;
+ color: var(--color-texto);
+ margin-bottom: 8px;
+}
+a {
+ color: var(--color-primario);
+ text-decoration: none;
+}
+header {
+ background-color: var(--color-primario);
+ color:     #F5F9E9;
+ padding: 24px px;
+ text-align: center;
+}
+header h1 {
+ color: #515751;
+ margin-bottom: 36px;
+}
+nav a {
+ color: var(--color-claro);
+ margin: 0 12px;
+ font-weight: bold;
+ padding: 4px 8px;
+}
+nav a:hover {
+ color: #624763;
+ border-bottom: 2px solid white;
+}
+main {
+ max-width: 800px;
+ margin: 0 auto;
+ padding: 32px 48px 50px 47px;
+}
+section {
+ margin-bottom: 40px;
+}
+article {
+ border: 1px solid var(#19180A);
+ border-radius: 8px;
+ padding: 16px 20px;
+ margin-bottom: 16px;
+}
+footer {
+ background-color: var(--color-texto);
+ color: #36453B;
+ text-align: center;
+ padding: 20px;
+ font-size: 0.875rem;
+}
+ul {
+ list-style: none;
+}
+li {
+ padding: 8px 0;
+ border-bottom: 1px solid var(--color-claro);
+}
+a {
+ transition: color 0.3s;
+}
+
+.titulo::before {
+  content: "★";
+  color:   var(--yellow);
+  position: right;
+  left:     0;
+}
+.boton:active {
+  transform: scale(0.94);
+  background: var(--color-fondo);
+}
+p::selection {
+  background: var(--purple);
+  color:       #0e0e14;
+}
+#juegos{
+ background-color: #6D98BA;
+ border : 5px double #5ed85e;
+}
+.como-soy li:first-child{
+  color: red;
+  font-size: 20px;
+  font-weight: bold;
+}
+img {
+  width: 100%;
+  height: 60%;
+  object-fit: cover;
+}
+.sobremi{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  
+}
+.articulo:hover{
+  filter: grayscale(80%);
+  transition: 1s;
+
+}
+blockquote{
+  border-left: 4px solid #555;
+  padding-left: 15px;
+  font-style: italic;
+  background-color: #e7a65c;
+  margin-top: 15px;
+  padding: 10px;
+}
+h1 span{
+  color: #3498db;
+  font-size: 40px;  
+}
+h1{
+  color: white;
+  text-align: center;
+  text-shadow:
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 40px #0ff;
+}
+body{
+  cursor: url('maicra.png'), auto;
+}
+article{
+  border: 4px dashed #00ffff;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+article:hover{
+  border-color: #ff00ff;
+}
+
+
+
+
+
+
+
